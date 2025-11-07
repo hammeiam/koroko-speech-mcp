@@ -2,6 +2,10 @@
 
 A Model Context Protocol server that provides text-to-speech capabilities using the Kokoro TTS model.
 
+<a href="https://glama.ai/mcp/servers/@hammeiam/koroko-speech-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@hammeiam/koroko-speech-mcp/badge" alt="Speech Server MCP server" />
+</a>
+
 ## Configuration
 
 The server can be configured using the following environment variables:
@@ -243,4 +247,4 @@ The `get_model_status` tool will now include retry information in its response:
     "text": "Model status: initializing (5s elapsed, retry 1/3)"
   }]
 }
-``` 
+```
